@@ -11,8 +11,11 @@ jobs:
     steps:
       - name: Pegar os arquivos
         uses: actions/checkout@v4
-      - name: Descompactar o projeto
-        run: unzip -o BittaSecurity-app-GITHUB.zip
+      - name: Descompactar o projeto (sempre o ZIP mais novo)
+        run: |
+          Z=$(ls -1 BittaSecurity-app-GITHUB*.zip | sort -V | tail -1)
+          echo "Pacote usado: $Z"
+          unzip -o "$Z"
       - name: Preparar o Java 17
         uses: actions/setup-java@v4
         with:
