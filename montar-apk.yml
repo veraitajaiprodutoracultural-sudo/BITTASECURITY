@@ -1,0 +1,44 @@
+name: Montar o aplicativo (APK)
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pegar os arquivos
+        uses: actions/checkout@v4
+      - name: Preparar o Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Preparar o Android
+        uses: android-actions/setup-android@v3
+      - name: Instalar componentes do Android
+        run: sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+      - name: Preparar o Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Montar o APK
+        run: gradle assembleDebug --no-daemon --stacktrace
+      - name: Separar o arquivo
+        run: |
+          mkdir -p saida
+          cp app/build/outputs/apk/debug/app-debug.apk "saida/BittaSecurity-0.3.0.apk"
+      - name: Guardar o APK (para baixar)
+        uses: actions/upload-artifact@v4
+        with:
+          name: BittaSecurity-apk
+          path: saida/BittaSecurity-0.3.0.apk
+      - name: Publicar versao (link direto)
+        continue-on-error: true
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: BittaSecurity APK ${{ github.run_number }}
+          files: saida/BittaSecurity-0.3.0.apk

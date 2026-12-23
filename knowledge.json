@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Meu celular está lento, travando ou demorando para abrir aplicativos",
+  "k": "lento lentidão travando trava travamentos desempenho melhorar acelerar velocidade engasga demora memória ram",
+  "a": "Reinicie o celular, verifique as atualizações do Android e dos aplicativos e confira o espaço livre em Configurações > Armazenamento. Remova apps que não usa e faça backup antes de apagar arquivos. Se só um aplicativo trava, atualize-o e tente limpar apenas seu cache. O Android gerencia a RAM automaticamente; não é necessário matar todos os aplicativos.",
+  "s": "https://support.google.com/android/answer/7667018?hl=pt-BR"
+ },
+ {
+  "q": "Como liberar espaço no armazenamento?",
+  "k": "espaço cheio armazenamento lotado memória interna liberar limpeza gb arquivos grandes download",
+  "a": "Abra a aba Arquivos do BITTASecurity, escaneie e procure vídeos grandes, downloads ou arquivos repetidos que você reconhece. Selecione somente aquilo que não precisa mais e faça backup primeiro. Confira Configurações > Armazenamento para localizar apps que ocupam espaço. Nunca apague arquivos desconhecidos ou fotos sem backup.",
+  "s": "https://support.google.com/android/answer/7431795?hl=pt-BR"
+ },
+ {
+  "q": "Como limpar cache de um aplicativo?",
+  "k": "cache limpar dados aplicativo app temporários configurações",
+  "a": "Vá a Configurações > Apps, escolha o aplicativo e abra Armazenamento e cache > Limpar cache. A primeira abertura depois disso pode ser mais lenta. Não confunda com Limpar armazenamento ou Limpar dados: essas opções podem apagar dados, configurações e sessões do aplicativo. O BITTASecurity não acessa o cache privado de outros apps.",
+  "s": "https://support.google.com/android/answer/7431795?hl=pt-BR"
+ },
+ {
+  "q": "Como economizar bateria?",
+  "k": "bateria carga descarregando carregar energia autonomia consumo economia",
+  "a": "Verifique Configurações > Bateria > Uso da bateria para identificar os apps que mais consomem energia. Reduza brilho, ajuste o tempo de tela e ative Economia de bateria quando necessário. Restrinja apenas apps que não precisam funcionar em segundo plano, pois isso pode atrasar notificações. Atualizações também podem ajudar.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Como proteger meu celular de vírus e aplicativos suspeitos?",
+  "k": "vírus virus malware segurança ameaça suspeito antivírus ameaça apk proteção proteger",
+  "a": "Abra a Play Store, toque no perfil e entre em Play Protect para verificar os aplicativos instalados. Mantenha Android e apps atualizados e instale apenas aplicativos de fontes confiáveis. O BITTASecurity faz uma análise local básica de nomes e cabeçalhos de arquivos compartilhados; não é uma certificação de que o celular está livre de malware.",
+  "s": "https://support.google.com/googleplay/answer/2812853?hl=pt-BR"
+ },
+ {
+  "q": "Como limpar arquivos do WhatsApp, Telegram ou Instagram?",
+  "k": "whatsapp zap telegram instagram mídia mídias conversa fotos vídeos mensagens rede social",
+  "a": "Use os recursos de gerenciamento de armazenamento do próprio aplicativo. No WhatsApp, abra Configurações > Armazenamento e dados > Gerenciar armazenamento. No Telegram, procure Dados e armazenamento > Uso do armazenamento. No BITTASecurity você pode localizar mídias e downloads compartilhados, mas não conversas privadas, senhas, dados internos ou históricos. Faça backup antes de excluir.",
+  "s": "https://support.google.com/android/answer/7431795?hl=pt-BR"
+ },
+ {
+  "q": "Qual a diferença entre RAM e armazenamento?",
+  "k": "ram memória memória ram armazenamento espaço processos desempenho lmkd",
+  "a": "RAM é a memória temporária usada por programas em execução. Armazenamento guarda fotos, documentos, apps e outros arquivos mesmo com o celular desligado. Quando há pressão na RAM, o Android gerencia processos e pode encerrar aqueles menos necessários. Limpar arquivos pode liberar armazenamento, mas não aumenta a RAM física.",
+  "s": "https://source.android.com/docs/core/perf?hl=pt-br"
+ },
+ {
+  "q": "Como atualizar o Android e os aplicativos?",
+  "k": "atualizar atualização android sistema versão software play store segurança patches",
+  "a": "Procure Configurações > Sistema > Atualização de software ou procure por atualização na busca das configurações. Na Play Store, toque em seu perfil > Gerenciar apps e dispositivo para verificar atualizações. As opções e os nomes dos menus mudam conforme o fabricante. Use conexão confiável e faça backup antes de grandes atualizações.",
+  "s": "https://support.google.com/android/answer/7667018?hl=pt-BR"
+ },
+ {
+  "q": "O celular está esquentando muito",
+  "k": "quente aquecimento calor esquentando temperatura superaquecimento",
+  "a": "Pare atividades exigentes, desconecte o carregador se o aparelho estiver muito quente e deixe-o descansar em local ventilado, à sombra. Não coloque na geladeira. Se houver cheiro, fumaça, bateria estufada ou aquecimento frequente, não use nem carregue o aparelho e procure assistência técnica autorizada.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Como evitar perder fotos e documentos?",
+  "k": "backup recuperar restauração salvar fotos documentos arquivos nuvem perder lixeira",
+  "a": "Antes de excluir arquivos, confira se há uma cópia em outro local que você consegue abrir. Use as opções de backup do Android, do Google Fotos ou do seu serviço de confiança. Verifique também se o app possui lixeira. A exclusão pelo BITTASecurity é permanente e precisa de confirmação.",
+  "s": "https://support.google.com/android/answer/7431795?hl=pt-BR"
+ },
+ {
+  "q": "O que o escaneamento do BITTASecurity verifica?",
+  "k": "escanear escaneamento scanner análise verificar scan arquivos como funciona",
+  "a": "O escaneamento lista arquivos compartilhados que o Android autoriza acessar. Analisa extensões potencialmente arriscadas e alguns sinais de executáveis disfarçados. O resultado mostra esses sinais, mas não prova infecção nem garante ausência de vírus. O acesso não inclui dados privados de outros aplicativos, dados apagados ou arquivos na nuvem.",
+  "s": "https://developer.android.com/training/data-storage/manage-all-files"
+ },
+ {
+  "q": "Como descobrir o que está ocupando espaço no celular?",
+  "k": "maiores tamanho grande pesado ocupando espaço gigabyte arquivos vídeos fotos",
+  "a": "Na aba Arquivos, selecione a categoria desejada e organize por tamanho. Toque em um arquivo para ver nome, localização, tamanho e resultado da análise. Se decidir apagar, confirme individualmente e verifique o backup. Vídeos e downloads grandes costumam ser bons candidatos a revisão, mas podem ser importantes.",
+  "s": "https://support.google.com/android/answer/7431795?hl=pt-BR"
+ },
+ {
+  "q": "Como melhorar a internet ou Wi-Fi lento?",
+  "k": "internet wifi wi-fi conexão dados móveis rede sinal lento download",
+  "a": "Teste em outra rede, reinicie o roteador se for seu e alterne Wi-Fi e dados móveis para identificar a origem da lentidão. Confira limites do seu plano e atualizações do aparelho. Evite instalar apps que prometem aumentar a internet automaticamente. Caso só um serviço esteja lento, o problema pode estar no próprio serviço.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "O que fazer se um aplicativo fecha sozinho?",
+  "k": "aplicativo fechando sozinho erro falha crash não abre reiniciando",
+  "a": "Reinicie o celular e atualize o aplicativo. Se o problema persistir, tente limpar o cache daquele aplicativo, sem limpar seus dados. Confirme se há espaço livre e atualizações do Android. Se necessário, consulte o suporte do aplicativo antes de desinstalar para não perder dados.",
+  "s": "https://support.google.com/android/answer/7664448?hl=pt-BR"
+ },
+ {
+  "q": "Como o Android otimiza o sistema?",
+  "k": "otimização otimizar aosp kernel sistema lmkd r8 pgo npu processo hardware desempenho técnico",
+  "a": "A documentação AOSP descreve recursos internos como lmkd para pressão de memória, otimizações de código R8 e PGO, melhorias de inicialização e recursos de bateria e hardware. Essas técnicas são do sistema ou do desenvolvimento de apps; um aplicativo comum não pode ajustar arbitrariamente esses componentes sem privilégios especiais.",
+  "s": "https://source.android.com/docs/core/perf?hl=pt-br"
+ },
+ {
+  "q": "Como encontrar arquivos repetidos?",
+  "k": "repetidos duplicados iguais cópias copia foto repetida mesma imagem",
+  "a": "Escaneie o aparelho, abra Arquivos e toque em Achar repetidos. O BITTASecurity compara o conteúdo inteiro, então só aparecem arquivos realmente iguais. Marque as cópias que não quer; ele sempre obriga a deixar uma. A exclusão é permanente, por isso confira antes.",
+  "s": ""
+ },
+ {
+  "q": "Recebi um link suspeito, o que eu faço?",
+  "k": "link suspeito golpe sms mensagem clicar cliquei phishing promoção falso site banco",
+  "a": "Não toque no link e não responda. Se já tocou, não digite nada, feche a página e apague o que tiver baixado. Se digitou uma senha, troque-a agora pelo aplicativo oficial. Se passou dados do banco, ligue para o número que está no verso do cartão.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Clonaram ou invadiram meu WhatsApp",
+  "k": "clonaram clonado whatsapp invadiram roubaram conta código seis dígitos golpe hackearam hacker",
+  "a": "Abra o WhatsApp e registre o seu número de novo com o código que chega por SMS: isso desconecta quem invadiu. Avise os contatos para não fazerem Pix. Depois ative Configurações > Conta > Confirmação em duas etapas. Nunca passe o código de seis números para ninguém.",
+  "s": "https://faq.whatsapp.com/"
+ },
+ {
+  "q": "Meu celular foi roubado ou perdido",
+  "k": "roubado roubaram furtaram perdi perdido sumiu localizar encontrar bloquear furto",
+  "a": "Em outro aparelho, abra google.com/android/find com a sua conta Google para localizar, bloquear ou apagar o celular. Peça à operadora o bloqueio do chip e ao banco o bloqueio do aplicativo. Registre o boletim de ocorrência. No Brasil, o Celular Seguro também ajuda a bloquear.",
+  "s": "https://www.google.com/android/find"
+ },
+ {
+  "q": "Como criar uma senha forte?",
+  "k": "senha forte senhas criar segura guardar gerenciador trocar esqueci",
+  "a": "Use uma frase longa, com quatro ou mais palavras que só você junta, e uma senha diferente em cada serviço. O gerenciador de senhas do Google guarda tudo para você. Não use nascimento, telefone ou nome de filho. Ninguém da BITTASecurity pede a sua senha.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "O que é verificação em duas etapas?",
+  "k": "verificação duas etapas dois fatores autenticação 2fa código confirmação extra conta google",
+  "a": "É uma segunda chave: além da senha, a conta pede um código ou um toque no celular. Mesmo que descubram a senha, a pessoa não entra. Ative primeiro no e-mail, no WhatsApp e no banco. Na conta Google, fica em Segurança.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Como ver as permissões dos aplicativos?",
+  "k": "permissão permissões câmera microfone localização acesso espionando espião aplicativo escutando",
+  "a": "Abra Configurações > Privacidade > Gerenciador de permissões. Veja quem usa câmera, microfone, localização e contatos e tire o que não faz sentido: uma lanterna não precisa dos seus contatos. Confira também Configurações > Acessibilidade: desligue ali o que você não conhece.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Aparece propaganda na tela toda hora",
+  "k": "propaganda anúncio anúncios pop-up popup aparece tela sozinho spam adware notificação",
+  "a": "Isso costuma vir de um aplicativo instalado há pouco tempo. Lembre qual foi o último e desinstale. Se a propaganda chega como notificação, segure o dedo nela para ver de quem é e desligue. No Chrome, veja Configurações > Notificações e bloqueie os sites que não conhece.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "O celular não carrega",
+  "k": "carrega carregador carregar cabo tomada entrada carregando devagar lento carga",
+  "a": "Teste outro cabo e outro carregador. Olhe a entrada com luz: poeira atrapalha; desligue o celular e limpe com um palito de madeira seco, sem forçar. Reinicie e tente de novo. Se a entrada estiver molhada, espere secar sem carregar. Bateria estufada: pare de usar e leve à assistência.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "O celular não liga ou a tela ficou preta",
+  "k": "não liga ligar tela preta apagou morreu desligou reiniciar forçar",
+  "a": "Deixe carregando por 30 minutos. Depois segure o botão de ligar por uns 20 segundos; em alguns modelos, junto com o de diminuir o volume. Se vibrar ou tocar com a tela preta, o problema pode ser a tela. Se nada acontecer, leve à assistência autorizada.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "É seguro usar Wi-Fi público?",
+  "k": "wifi público shopping aeroporto praça rede aberta seguro banco grátis",
+  "a": "Serve para ler notícias, mas evite banco e compras. Prefira os dados móveis para isso. Desative a conexão automática em redes abertas e desconfie de rede com nome quase igual ao do lugar.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Fiz um Pix para um golpista",
+  "k": "pix golpe golpista transferi dinheiro caí banco devolver estelionato mandei",
+  "a": "Aja rápido: abra o aplicativo do banco ou ligue para o número oficial e peça a devolução pelo MED, o Mecanismo Especial de Devolução do Pix. Guarde as conversas e o comprovante e registre o boletim de ocorrência. Não pague quem promete recuperar o dinheiro: é outro golpe.",
+  "s": "https://www.bcb.gov.br/"
+ },
+ {
+  "q": "Posso instalar aplicativo fora da Play Store?",
+  "k": "apk fora play store baixar instalar aplicativo desconhecido fonte site instalador",
+  "a": "Só se você tiver certeza de quem fez. Muito vírus de banco chega em APK mandado por mensagem. Baixe apenas do site oficial, nunca de link recebido, e desligue depois a permissão de instalar apps desconhecidos. Não desative o Play Protect.",
+  "s": "https://support.google.com/googleplay/answer/2812853?hl=pt-BR"
+ },
+ {
+  "q": "Sem som ou som baixo no celular",
+  "k": "som áudio volume mudo baixo alto-falante fone ouvir chamada",
+  "a": "Confira os volumes separados de mídia, toque e chamada: aperte o botão de volume e toque nos três pontinhos. Veja se o Não perturbe ou o Bluetooth estão ligados. Reinicie. Limpe o alto-falante com uma escova macia e seca.",
+  "s": "https://support.google.com/android/"
+ },
+ {
+  "q": "Como funciona a licença do BITTASecurity?",
+  "k": "licença bittasecurity vencida renovar usuário entrar login trocar celular conta validade",
+  "a": "Você entra uma vez com usuário, senha e licença, e o celular fica ligado à sua conta. Trocou de celular? Desconecte o antigo em Minha conta, no site, e entre no novo. Se a licença vencer, a IA online para, mas o escaneamento e o guia continuam. Para renovar, fale com o suporte.",
+  "s": ""
+ }
+]
