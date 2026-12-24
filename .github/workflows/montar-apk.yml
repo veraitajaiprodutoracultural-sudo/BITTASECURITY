@@ -4,7 +4,7 @@ on:
   push:
     branches: [ main ]
     paths:
-      - 'BittaSecurity-app-GITHUB-0.4.0.zip'
+      - 'BittaSecurity-app-GITHUB-0.4.0-importfix.zip'
       - '.github/workflows/montar-apk.yml'
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
       - name: Extrair o código 0.4.0
         run: |
           mkdir -p BittaSecurity-app
-          unzip -o BittaSecurity-app-GITHUB-0.4.0.zip -d .
+          unzip -o BittaSecurity-app-GITHUB-0.4.0-importfix.zip -d .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
